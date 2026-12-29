@@ -1,0 +1,4 @@
+1|Umum
+2|Anak
+3|Gigi
+4|Kulit

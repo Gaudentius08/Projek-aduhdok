@@ -1,0 +1,9 @@
+1|admin|admin123|Raka Pratama|081200000001|1|1
+2|manager|manager123|Dimas Saputra|081200000002|2|1
+3|apoteker|apoteker123|Maya Sari|081200000003|3|1
+4|dokter.arif|dokter123|dr. Arif Pratama|081200000201|4|1
+5|dokter.rina|dokter123|dr. Rina Amalia|081200000202|4|1
+6|dokter.laila|dokter123|drg. Laila Putri|081200000203|4|1
+7|dokter.bima|dokter123|dr. Bima Satria|081200000204|4|1
+8|customer|customer123|Nabila Putri|081200000102|5|1
+9|tari|tari123|Tari Wulandari|081200000103|5|0

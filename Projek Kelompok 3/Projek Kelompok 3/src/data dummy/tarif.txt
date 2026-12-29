@@ -1,0 +1,12 @@
+1|Bekasi Barat|10000
+2|Bekasi Selatan|12000
+3|Bekasi Timur|14000
+4|Bekasi Utara|15000
+5|Rawalumbu|15000
+6|Medan Satria|12000
+7|Pondok Gede|15000
+8|Pondok Melati|15000
+9|Jatiasih|17000
+10|Jatisampurna|20000
+11|Mustika Jaya|18000
+12|Bantargebang|20000
